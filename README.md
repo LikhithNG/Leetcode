@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/LikhithNG/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/LikhithNG/Leetcode/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/LikhithNG/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0383-ransom-note](https://github.com/LikhithNG/Leetcode/tree/master/0383-ransom-note) |
 ## Two Pointers
 |  |
 | ------- |
@@ -34,4 +35,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0242-valid-anagram](https://github.com/LikhithNG/Leetcode/tree/master/0242-valid-anagram) |
+| [0383-ransom-note](https://github.com/LikhithNG/Leetcode/tree/master/0383-ransom-note) |
+## Counting
+|  |
+| ------- |
+| [0383-ransom-note](https://github.com/LikhithNG/Leetcode/tree/master/0383-ransom-note) |
 <!---LeetCode Topics End-->
