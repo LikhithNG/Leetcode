@@ -14,10 +14,7 @@ class Solution:
                 result2[char]+=1
             else:
                 result2[char]=1
-        if result1==result2:
-            return True 
-        else:
-            return False
+        return result1==result2
             
     
 
